@@ -1,5 +1,14 @@
 # Project Progress - SAM_Psychrometrics (2026-Q4)
 
+## Q4 release merged into master (SAM_Psychrometrics#15) - 2026-12-29
+
+- **PR/status:** [SAM_Psychrometrics#15](https://github.com/SAM-BIM/SAM_Psychrometrics/pull/15) merged into `master` at `e6be00d810189a04fac2c6246c34ce7a36eeda4f` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`270e8db6cd0daf5a9ffc7ceb66b0327ca349e81f`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Build (Windows) success](https://github.com/SAM-BIM/SAM_Psychrometrics/actions/runs/52542067102).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Q4 engineering standards references closeout - 2026-10-16
 
 - **PR**: SAM-BIM/SAM_Psychrometrics#13 -> `sow/2026-Q4`, **merged 2026-10-16**, merge commit `b0c526f26acb7f8512492bb9a337a648d441e584` pinned to approved head `58791ae48419b1c3997b82c996c2e2d928cbb64c` (`--match-head-commit`). Part of a five-repository rollout (SAM_OCCT#79, SAM_OpenStudio#29, SAM_Tas#102, SAM_Tas_Grasshopper#15, SAM_Psychrometrics#13).
